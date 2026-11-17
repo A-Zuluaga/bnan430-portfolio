@@ -87,3 +87,29 @@ Accents - #7F8B5A, #3F7A7A, #85372B
 Neutrals - #E5EFF7, #F2EFEA, #FFFFF
 
 Company Description:  Based on the prompt for the company logo, I need some ideas for a description of my business and what I offer to customers.
+
+
+
+-- Nov 16, 2026: Product Pitch with Adobe Express - -
+
+Pitch to Jordan Ellis, VP of Card Growth at Bear Down Bank: approve a nine-week first phase to pilot Wildcat Rewards.
+
+[ADOBE EXPRESS Shareable Link (PDF)](  https://express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:345de333-9095-5baf-91ba-1661eec4ca14?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other  ) · 
+
+[WORK SAMPLE](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/adobe/zuluaga-product-pitch.pdf) 
+
+Toughest objection: With 68 of the 97 prospects in Texas, will we really learn enough about the other four states to make a sound expansion decision?
+Training completed: Nov 15, 2026 
+
+REFERENCES
+
+OpenAI. (2026, November 17). Various prompts to expand verbiage for estimated project plan and to address concern  [Generative AI chat]. ChatGPT.
+
+AI PROMPTS AND TITLES:
+
+Title Slide: Create a graphical image of a laptop with charts and data coming from it as a person's hands are typing on it. Generated with Adobe Firefly in Adobe Express.
+Slide 5: Would like to expand on the verbiage entered to describe the different phases for the pilot, which should outline activities to support data collection, validation, metrics and monitoring.
+Slide 6: Create a graphical image of credit cards, chart moving upwards against a financial center background. Generated with Adobe Firefly in Adobe Express.
+Slide 6: As the VP of Card Growth, based on the information for the pilot and the content in the deck, what are the top three objections you would raise before hiring this firm and approving their project. 
+Slide 7: Create a graphical image of data analysis elements, such as numbers and figures and dashboard and project plan. Generated with Adobe Firefly in Adobe Express.
+
