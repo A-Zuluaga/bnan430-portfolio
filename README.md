@@ -39,7 +39,20 @@ to recover $86,270 in net contribution losses.
 
 [View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/azuluaga/viz/Mid-TierInsideSalesAccountsDriveNetLossesDespiteStrongTop-AccountPerformance/AccountPortfolioDashboard)
 
+#
 
+### Selecting the Target Customer Segment and Pilot Market for the Wildcat Rewards Credit Card
+
+**Client: ** Bear Down Bank · **For:** Jordan Ellis, VP of Card Growth · **Decision:** Determine 
+the optimal customer target group and area to pilot the Wildcat Rewards credit card mailing.
+
+**Recommendation:** Target the southwestern regional states consisting of California, Nevada, Texas,
+Utah, New Mexico, and Colorado. By targeting these adjacent states, the pilot will reach a pool
+of 131 eligible customers who meet all of the guardrail requirements at the approved 670 FICO cutoff.
+
+**Built with:** Tableau (relationships, parameters, navigation buttons), Excel 
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/azuluaga/viz/TargetGenZandMillennialsinUnder-PenetratedMarketsforWildcatRewardsPre-Approval/ExploratoryDashboard)
 
 
 
