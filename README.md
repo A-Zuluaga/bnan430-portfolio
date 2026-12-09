@@ -62,8 +62,9 @@ of 131 eligible customers who meet all of the guardrail requirements at the appr
 
 [Advancing in Excel and Tableau Pt. 3: Card Portfolio Review – Contactless Readiness](https://public.tableau.com/views/AdvancinginExcelandTableauPt_3/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
+[Adobe Express - Product Pitch](https://express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:345de333-9095-5baf-91ba-1661eec4ca14?sdid=C4SZ2FYJ&pageId=0ebf4c02-fc9f-44dc-842d-8ac9969c3a8c&category=search)
 
-
+[Adobe Express - Infographic](
 
 
 # Training and Credentials
