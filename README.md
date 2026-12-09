@@ -27,7 +27,7 @@ needs the margin recovery plan.
 
 #
 
-### Identify the lowest profitability subcategory for a Margin Recovery Plan
+### Determine the Inside Sales Accounts that are driving losses
 
 **Client: ** Southwest Office Solutions · **For:** Marcus Reyes, VP of Sales · **Decision:** Determine 
 changes needed to account tiers, service costs and/or discount policies to offset losses.
