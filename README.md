@@ -6,7 +6,8 @@ Target Role: Data Visualization & Business Analyst
 
 As a senior studying Business Analytics at the University of Arizona, I specialize in bridging technical analysis with clear visual communication. I have developed interactive dashboards, statistical reports, and executive presentations using Tableau, Power BI, Excel, and Adobe Express. I am aiming for a role in business intelligence or analytics where I can help teams spot trends, recover margins, and make confident data-backed decisions.
 
-LinkedIn: 
+LinkedIn: [https://www.linkedin.com/in/alejandrozuluaga02/]
+
 Tableau Public: 
 
 # Featured Work
