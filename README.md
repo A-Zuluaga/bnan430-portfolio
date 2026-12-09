@@ -1,7 +1,18 @@
+# About Me
+
+
+# Featured Work
+
+
+# More Work
 
 
 
+# Training and Credentials
 
+
+
+# How I use AI
 
 
 
