@@ -64,7 +64,7 @@ of 131 eligible customers who meet all of the guardrail requirements at the appr
 
 [Adobe Express - Product Pitch](https://express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:345de333-9095-5baf-91ba-1661eec4ca14?sdid=C4SZ2FYJ&pageId=0ebf4c02-fc9f-44dc-842d-8ac9969c3a8c&category=search)
 
-[Adobe Express - Infographic](
+[Adobe Express - Infographic](https://express.adobe.com/id/urn:aaid:sc:VA6C2:390fd6de-0da1-5a0c-a032-f51dd5a2e4fe?invite=true&accept=true&promoid=Z2G1FQKR&mv=other)
 
 
 # Training and Credentials
