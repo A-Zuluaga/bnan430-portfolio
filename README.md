@@ -58,10 +58,21 @@ of 131 eligible customers who meet all of the guardrail requirements at the appr
 
 # More Work
 
+[Company Account Profitability & Tier Analysis - Develop a set of dashboard to describe Data Transformations in Net Contribution](https://public.tableau.com/views/AdvancinginExcelandTableau-Pt_2_17900599201630/AccountPortfolioDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+[Advancing in Excel and Tableau Pt. 3: Card Portfolio Review – Contactless Readiness](https://public.tableau.com/views/AdvancinginExcelandTableauPt_3/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+
+
 
 
 # Training and Credentials
 
+[Intro to Power BI, Completed on October 11, 2026](https://public.tableau.com/views/PowerBITrainingCertifications_17912641323870/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+[Introduction to DAX in Power BI, Completed on October 05, 2026](https://public.tableau.com/views/PowerBITrainingCertifications_17912641323870/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+[Data Visualization in Power BI, Completed on October 12, 2026](https://public.tableau.com/views/PowerBITrainingCertifications_17912641323870/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 
 # How I use AI
@@ -69,7 +80,7 @@ of 131 eligible customers who meet all of the guardrail requirements at the appr
 
 
 
-# Course Log (history)
+# Course Log (History)
 # bnan430-portfolio
 Portfolio Projects from my BNAN 430 course
   
