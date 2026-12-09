@@ -10,19 +10,20 @@ LinkedIn:  https://www.linkedin.com/in/alejandrozuluaga02/
 
 Tableau Public:  https://public.tableau.com/app/profile/azuluaga/vizzes
 
+
 # Featured Work
 
-### Add temporary call-center staff for Q4: 1,661 cards expire in six months 
+### Identify the lowest profitability subcategory for a Margin Recovery Plan
 
-**Client: ** Bear Down Bank · **For:** Contact Center Manager · **Decision:** whether to add 
-temporary staff for the card-reissue wave 
+**Client: ** Southwest Office Solutions · **For:** Anita Reyes, VP of Merchandising · **Decision:** Determine which
+single product subcategory requires a margin recovery plan for the upcoming fiscal year
 
-**Recommendation:** Bring in temporary staff for Q4 2026 and Q1 2027, when 1,661 cards 
-expire against a usual 232 to 407 a quarter. 
+**Recommendation:** Since Tables is driving 79% of all subcategory losses (-$16,937), this sub-category
+needs the margin recovery plan.
 
 **Built with:** Tableau (relationships, parameters, navigation buttons), Excel 
 
-[View the interactive dashboard on Tableau Public](paste your Tableau Public link)
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/azuluaga/viz/ThreeSubcategoriesandFourCoreStatesAccountfortheMajorityofProfitErosion/ExploratoryDash)
 
 
 
