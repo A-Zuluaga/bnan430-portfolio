@@ -74,11 +74,11 @@ of 131 eligible customers who meet all of the guardrail requirements at the appr
 
 # Training and Credentials
 
-[Intro to Power BI, Completed on October 11, 2026](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/power-bi/Introduction%20to%20Power%20BI%20-%20Certificate.pdf)
+[Intro to Power BI - completed on October 11, 2026](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/power-bi/Introduction%20to%20Power%20BI%20-%20Certificate.pdf)
 
-[Introduction to DAX in Power BI, Completed on October 05, 2026](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/power-bi/Power%20BI%20Intro%20to%20DAX%20-%20Certificate.pdf)
+[Introduction to DAX in Power BI - completed on October 05, 2026](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/power-bi/Power%20BI%20Intro%20to%20DAX%20-%20Certificate.pdf)
 
-[Data Visualization in Power BI, Completed on October 12, 2026](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/power-bi/Data%20Visualization%20in%20Power%20BI%20-%20Certificate.pdf)
+[Data Visualization in Power BI - completed on October 12, 2026](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/power-bi/Data%20Visualization%20in%20Power%20BI%20-%20Certificate.pdf)
 
 
 # How I use AI
