@@ -37,7 +37,7 @@ to recover $86,270 in net contribution losses.
 
 **Built with:** Tableau (relationships, parameters, navigation buttons), Excel 
 
-[View the interactive dashboard on Tableau Public](•	https://public.tableau.com/app/profile/azuluaga/viz/Mid-TierInsideSalesAccountsDriveNetLossesDespiteStrongTop-AccountPerformance/AccountPortfolioDashboard)
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/azuluaga/viz/Mid-TierInsideSalesAccountsDriveNetLossesDespiteStrongTop-AccountPerformance/AccountPortfolioDashboard)
 
 
 
