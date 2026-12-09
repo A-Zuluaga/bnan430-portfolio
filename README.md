@@ -25,6 +25,21 @@ needs the margin recovery plan.
 
 [View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/azuluaga/viz/ThreeSubcategoriesandFourCoreStatesAccountfortheMajorityofProfitErosion/ExploratoryDash)
 
+#
+
+### Identify the lowest profitability subcategory for a Margin Recovery Plan
+
+**Client: ** Southwest Office Solutions · **For:** Anita Reyes, VP of Merchandising · **Decision:** Determine which
+single product subcategory requires a margin recovery plan for the upcoming fiscal year
+
+**Recommendation:** Since Tables is driving 79% of all subcategory losses (-$16,937), this sub-category
+needs the margin recovery plan.
+
+**Built with:** Tableau (relationships, parameters, navigation buttons), Excel 
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/azuluaga/viz/ThreeSubcategoriesandFourCoreStatesAccountfortheMajorityofProfitErosion/ExploratoryDash)
+
+
 
 
 
