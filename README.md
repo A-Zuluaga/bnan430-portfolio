@@ -62,9 +62,14 @@ of 131 eligible customers who meet all of the guardrail requirements at the appr
 
 [Advancing in Excel and Tableau Pt. 3: Card Portfolio Review – Contactless Readiness](https://public.tableau.com/views/AdvancinginExcelandTableauPt_3/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-[Adobe Express - Product Pitch](https://express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:345de333-9095-5baf-91ba-1661eec4ca14?sdid=C4SZ2FYJ&pageId=0ebf4c02-fc9f-44dc-842d-8ac9969c3a8c&category=search)
+[Adobe Express - Wildcat Rewards Customer - Product Pitch](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/adobe/zuluaga-Wildcat%20Rewards%20Pitch%20Deck.pdf)
 
-[Adobe Express - Infographic](https://express.adobe.com/id/urn:aaid:sc:VA6C2:390fd6de-0da1-5a0c-a032-f51dd5a2e4fe?invite=true&accept=true&promoid=Z2G1FQKR&mv=other)
+[Adobe Express - Wildcat Rewards - Infographic](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/adobe/zuluaga-Wildcat%20Rewards%20Customer%20Infographic.pdf)
+
+[Adobe Express - Data Storytelling - Pitch Deck Exercise](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/adobe/zuluaga-data-storytelling1-PitchDeck-Speak%20with%20Presence.pdf)
+
+[Adobe Express - Data Storytelling - Infographic Exercise](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/adobe/zuluaga-data-storytelling2-Infographic-Protect%20the%20Tortoise.png)
+
 
 
 # Training and Credentials
