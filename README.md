@@ -79,6 +79,8 @@ of 131 eligible customers who meet all of the guardrail requirements at the appr
 
 [Data Visualization in Power BI - completed on October 12, 2026](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/power-bi/Data%20Visualization%20in%20Power%20BI%20-%20Certificate.pdf)
 
+[Claude AI Fluency: Framework & Foundations](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/ai/Completion%20Certificate%20-%20Claude%20AI%20Fluency%20Framework%20%26%20Foundations.pdf)
+
 
 # How I use AI
 
