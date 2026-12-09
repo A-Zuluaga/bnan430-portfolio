@@ -15,8 +15,8 @@ As a senior studying Business Analytics at the University of Arizona, I speciali
 
 ### Identify the lowest profitability subcategory for a Margin Recovery Plan
 
-**Client: ** Southwest Office Solutions · **For:** Anita Reyes, VP of Merchandising · **Decision:** Determine which
-single product subcategory requires a margin recovery plan for the upcoming fiscal year
+**Client: ** Southwest Office Solutions · **For:** Anita Reyes, VP of Merchandising · **Decision:** 
+Determine which single product subcategory requires a margin recovery plan for the upcoming fiscal year.
 
 **Recommendation:** Since Tables is driving 79% of all subcategory losses (-$16,937), this sub-category
 needs the margin recovery plan.
@@ -29,15 +29,15 @@ needs the margin recovery plan.
 
 ### Identify the lowest profitability subcategory for a Margin Recovery Plan
 
-**Client: ** Southwest Office Solutions · **For:** Anita Reyes, VP of Merchandising · **Decision:** Determine which
-single product subcategory requires a margin recovery plan for the upcoming fiscal year
+**Client: ** Southwest Office Solutions · **For:** Marcus Reyes, VP of Sales · **Decision:** Determine 
+changes needed to account tiers, service costs and/or discount policies to offset losses.
 
-**Recommendation:** Since Tables is driving 79% of all subcategory losses (-$16,937), this sub-category
-needs the margin recovery plan.
+**Recommendation:** Discontinue service for the 50 lowest-performing accounts in order
+to recover $86,270 in net contribution losses.
 
 **Built with:** Tableau (relationships, parameters, navigation buttons), Excel 
 
-[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/azuluaga/viz/ThreeSubcategoriesandFourCoreStatesAccountfortheMajorityofProfitErosion/ExploratoryDash)
+[View the interactive dashboard on Tableau Public](•	https://public.tableau.com/app/profile/azuluaga/viz/Mid-TierInsideSalesAccountsDriveNetLossesDespiteStrongTop-AccountPerformance/AccountPortfolioDashboard)
 
 
 
