@@ -1,2 +1,0 @@
-#ADOBE EXPRESS - Sample Files
-#
