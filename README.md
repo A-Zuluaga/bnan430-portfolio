@@ -66,10 +66,9 @@ of 131 eligible customers who meet all of the guardrail requirements at the appr
 
 [Adobe Express - Wildcat Rewards - Infographic](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/adobe/zuluaga-Wildcat%20Rewards%20Customer%20Infographic.pdf)
 
-[Adobe Express - Data Storytelling - Pitch Deck Exercise](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/adobe/zuluaga-data-storytelling1-PitchDeck-Speak%20with%20Presence.pdf)
+[Adobe Express - Data Storytelling - Infographic Exercise](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/adobe/zuluaga-AdobeExpress-DataStorytelling-Infographic-Protect%20the%20Tortoise.png)
 
-[Adobe Express - Data Storytelling - Infographic Exercise](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/adobe/zuluaga-data-storytelling2-Infographic-Protect%20the%20Tortoise.png)
-
+[Adobe Express - Data Storytelling - Pitch Deck Exercise](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/adobe/zuluaga-AdobeExpress-Product%20Pitch%20GenAI-PitchDeck-Speak%20with%20Presence.pdf)
 
 
 # Training and Credentials
