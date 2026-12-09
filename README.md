@@ -80,8 +80,7 @@ of 131 eligible customers who meet all of the guardrail requirements at the appr
 
 
 
-# Course Log (History)
-# bnan430-portfolio
+# Course Log (bnan430-portfolio-history)
 Portfolio Projects from my BNAN 430 course
   
 Initial E-Commerce Profitability Analysis, Develop a basic Profitability set of dashboards and explaination in design, 
