@@ -1,8 +1,10 @@
+#My PowerBI Story
 
--- Intro to Power BI, Completed on October 11, 2026 -- https://public.tableau.com/views/PowerBITrainingCertifications_17912641323870/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+[Introduction to Power BI - completed on October 11, 2026](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/power-bi/Introduction%20to%20Power%20BI%20-%20Certificate.pdf)
 
 One major task Power BI handles automatically that I previously did by hand in Tableau is connecting data from different tables and structuring the visual layout. In Power BI, visuals are created directly on the report canvas, whereas Tableau requires building individual worksheets and manually dragging them onto a dashboard. Power BI's autodetect feature links tables automatically, compared to Tableau where I manually verify the connections. Power BI automatically generates descriptive titles for visuals based on the fields placed in the x - axis, y - axis, or values sections, which saves a significant amount of setup time.
 
+#
 -- Introduction to DAX in Power BI, Completed on October 05, 2026 -- https://public.tableau.com/views/PowerBITrainingCertifications_17912641323870/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 I calculated the subcategory profit margin for Flex 3 by dividing total profit by total revenue. In Power BI, I would build this as a measure instead of a calculated column. This filter allows for contexts to be applied to the visual. Having the subcategory measure stored in the data table allows for VP Reyes to select different categories and set her own profit ranges. Without needing an Analyst to make an additional report, VP Reyes is able to make decisions about the profitability of office supply categories.
