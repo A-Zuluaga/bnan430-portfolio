@@ -1,4 +1,4 @@
-#How I use AI
+# How I use AI
 
 In my analysis, I use AI to check my logic and understanding of the problem that I am presenting.
 
