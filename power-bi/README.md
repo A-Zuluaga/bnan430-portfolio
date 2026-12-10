@@ -6,7 +6,7 @@ One major task Power BI handles automatically that I previously did by hand in T
 
 #
 
--- Introduction to DAX in Power BI, Completed on October 05, 2026 -- https://public.tableau.com/views/PowerBITrainingCertifications_17912641323870/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+[Introduction to DAX in Power BI - completed on October 05, 2026](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/power-bi/Power%20BI%20Intro%20to%20DAX%20-%20Certificate.pdf)
 
 I calculated the subcategory profit margin for Flex 3 by dividing total profit by total revenue. In Power BI, I would build this as a measure instead of a calculated column. This filter allows for contexts to be applied to the visual. Having the subcategory measure stored in the data table allows for VP Reyes to select different categories and set her own profit ranges. Without needing an Analyst to make an additional report, VP Reyes is able to make decisions about the profitability of office supply categories.
 
