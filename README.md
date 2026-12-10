@@ -10,7 +10,7 @@ As a senior studying Business Analytics at the University of Arizona, I speciali
 
 [My Tableau Public](https://public.tableau.com/app/profile/azuluaga/vizzes)
 
-
+#
 # Featured Work
 
 ### Identify the lowest profitability subcategory for a Margin Recovery Plan
@@ -55,7 +55,7 @@ of 131 eligible customers who meet all of the guardrail requirements at the appr
 [View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/azuluaga/viz/TargetGenZandMillennialsinUnder-PenetratedMarketsforWildcatRewardsPre-Approval/ExploratoryDashboard)
 
 
-
+#
 # More Work
 
 [Company Account Profitability & Tier Analysis - Develop a set of dashboard to describe Data Transformations in Net Contribution](https://public.tableau.com/views/AdvancinginExcelandTableau-Pt_2_17900599201630/AccountPortfolioDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
@@ -70,7 +70,7 @@ of 131 eligible customers who meet all of the guardrail requirements at the appr
 
 [Adobe Express - Data Storytelling - Pitch Deck Exercise](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/adobe/zuluaga-AdobeExpress-Product%20Pitch%20GenAI-PitchDeck-Speak%20with%20Presence.pdf)
 
-
+#
 # Training and Credentials
 
 [My PowerBI Story](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/power-bi/README.md)
@@ -83,7 +83,7 @@ of 131 eligible customers who meet all of the guardrail requirements at the appr
 
 [Claude AI Fluency: Framework & Foundations](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/ai/Completion%20Certificate%20-%20Claude%20AI%20Fluency%20Framework%20%26%20Foundations.pdf)
 
-
+#
 # How I use AI
 
 [Read here to learn how I apply AI in my work](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/ai/README.md)
