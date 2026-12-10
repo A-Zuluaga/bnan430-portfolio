@@ -12,7 +12,7 @@ I calculated the subcategory profit margin for Flex 3 by dividing total profit b
 
 #
 
--- Data Visualization in Power BI, Completed on October 12, 2026 -- https://public.tableau.com/views/PowerBITrainingCertifications_17912641323870/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+[Data Visualization in Power BI - completed on October 12, 2026](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/power-bi/Data%20Visualization%20in%20Power%20BI%20-%20Certificate.pdf)
 
 Dear Sarah,
 
