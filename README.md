@@ -88,7 +88,7 @@ of 131 eligible customers who meet all of the guardrail requirements at the appr
 
 [Read here to learn how I apply AI in my work](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/ai/README.md)
 
-
+#
 
 # Course Log (bnan430-portfolio-history)
 Portfolio Projects from my BNAN 430 course
