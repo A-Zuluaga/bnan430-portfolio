@@ -84,6 +84,7 @@ of 131 eligible customers who meet all of the guardrail requirements at the appr
 
 # How I use AI
 
+[Read here to learn how I apply AI in my work](https://github.com/A-Zuluaga/bnan430-portfolio/blob/main/ai/README.md)
 
 
 
